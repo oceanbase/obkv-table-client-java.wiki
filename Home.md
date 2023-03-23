@@ -7,4 +7,5 @@ Simplified Chinese (简体中文) [Coming soon]
 
 # Release Notes 
 - [1.0.0 Release Notes (2023-01-03) ](https://github.com/oceanbase/obkv-table-client-java/wiki/1.0.0-Release-Notes-(2023-01-03))
-- [1.0.1 Release Notes (2023-02-09) ](https://github.com/oceanbase/obkv-table-client-java/wiki/1.0.1-Release-Notes-(2023-02-09))  
+- [1.0.1 Release Notes (2023-02-09) ](https://github.com/oceanbase/obkv-table-client-java/wiki/1.0.1-Release-Notes-(2023-02-09))
+- [1.0.2 Release Notes (2023-03-09) ](https://github.com/oceanbase/obkv-table-client-java/wiki/1.0.2-Release-Notes-(2023-03-09)) 

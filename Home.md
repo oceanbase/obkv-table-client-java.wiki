@@ -3,7 +3,7 @@ Welcome to the obkv-table-client-java wiki!
 # Documentation
 English [Coming soon]
 
-[Simplified Chinese (简体中文)](https://github.com/oceanbase/obkv-table-client-java/wiki/Documentation-Simplified-Chinese)
+[Simplified Chinese (简体中文)](https://github.com/oceanbase/obkv-table-client-java/wiki/OBKV-Java%E5%AE%A2%E6%88%B7%E7%AB%AF-%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3)
 
 # Release Notes 
 - [1.0.0 Release Notes (2023-01-03) ](https://github.com/oceanbase/obkv-table-client-java/wiki/1.0.0-Release-Notes-(2023-01-03))

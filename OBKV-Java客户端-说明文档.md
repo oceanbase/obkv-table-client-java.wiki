@@ -1,6 +1,6 @@
 欢迎使用 OBKV Java 客户端！
 # 简介
-OBKV Java 客户端可以用来访问 [OceanBase](https://github.com/oceanbase/oceanbase) 数据库中数据，通过这样的方法可以减少 SQL 解析、复杂事务等任务的繁重的开销，更快的访问存储数据。
+OBKV Java 客户端可以用来访问 [OceanBase](https://github.com/oceanbase/oceanbase) 数据库中数据，OBKV ByPass SQL 层、为用户提供更加简单高效的表模型接口，满足用户对于低时延，高吞吐的数据读写要求。
 # 目录
 ## 接口文档
 1. [数据类型](https://github.com/oceanbase/obkv-table-client-java/wiki/%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B)

@@ -22,3 +22,4 @@ English [Coming soon]
 - [1.2.8 Release Notes (2024-02-27) ](https://github.com/oceanbase/obkv-table-client-java/wiki/1.2.8-Release-Notes-(2024-02-27))
 - [1.2.9 Release Notes (2024-04-11) ](https://github.com/oceanbase/obkv-table-client-java/wiki/1.2.9-Release-Notes-(2024-04-11))
 - [1.2.10 Release Notes (2024-05-14) ](https://github.com/oceanbase/obkv-table-client-java/wiki/1.2.10-Release-Notes-(2024-05-14))
+- [1.2.11 Release Notes (2024-05-29) ](https://github.com/oceanbase/obkv-table-client-java/wiki/1.2.11-Release-Notes-(2024-05-29))

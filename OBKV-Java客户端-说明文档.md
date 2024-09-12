@@ -10,6 +10,6 @@ OBKV Java 客户端提供 API 接口来直接访问 [OceanBase](https://github.c
 5. [查询接口](https://github.com/oceanbase/obkv-table-client-java/wiki/%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3)
 6. [聚合操作接口](https://github.com/oceanbase/obkv-table-client-java/wiki/%E8%81%9A%E5%90%88%E6%93%8D%E4%BD%9C%E6%8E%A5%E5%8F%A3)
 ## 监控
-1. [监控指标说明]（https://github.com/oceanbase/obkv-table-client-java/wiki/OBKV%E2%80%90TableAPI-%E7%9B%91%E6%8E%A7%E6%8C%87%E6%A0%87）
+1. [监控指标说明](https://github.com/oceanbase/obkv-table-client-java/wiki/OBKV%E2%80%90TableAPI-%E7%9B%91%E6%8E%A7%E6%8C%87%E6%A0%87)
 ## 常见问题
 [常见问题及解答](https://github.com/oceanbase/obkv-table-client-java/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
